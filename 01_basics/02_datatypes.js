@@ -1,5 +1,5 @@
 // number, string, boolean, undefined, null, bigint, symbol - Primitive
-// object, array object, date object - non primitive
+// object, array, functions, date object - non primitive (reference)
 
 //number - number
 let age = 18
@@ -32,6 +32,10 @@ let jam = null;
 console.log(jam);
 console.log(typeof (jam));
 
+//symbol
+const id = Symbol('123');
+console.log(id);
+
 //object - object
 const student = {
     name: "armaan",
@@ -51,4 +55,11 @@ console.log(typeof (fruits));
 const date = new Date("2025-12-25");
 console.log(date);
 console.log(typeof (date));
+
+// function
+const myFunction = function(){
+    console.log("Datatype function");
+}
+
+myFunction();
 

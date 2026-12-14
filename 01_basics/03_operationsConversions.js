@@ -58,11 +58,41 @@
 // console.log(typeof(NumtoBool));  // number --> boolean, but the value in true/false
 // console.log(NumtoBool);
 
-//F. number to string
-let someNumber = 333;
-console.log(someNumber);
-console.log(typeof(someNumber));
+// //F. number to string
+// let someNumber = 333;
+// console.log(someNumber);
+// console.log(typeof(someNumber));
 
-let NumtoString = String(someNumber);
-console.log(typeof(NumtoString));  // number --> string, but the value is Number in string
-console.log(NumtoString);
+// let NumtoString = String(someNumber);
+// console.log(typeof(NumtoString));  // number --> string, but the value is Number in string
+// console.log(NumtoString);
+
+
+// ------------------- Operations --------------------
+
+let str1 = "hi"
+let str2 = " Simmz"
+let str3 = str1 + str2;
+console.log(str3);
+console.log("2" + "2");  //string concat
+console.log(2 + "2");  //string concat
+console.log("2" + 2);  //string concat
+console.log("2" + 2 + 2);  //every number after string act as a string
+console.log(2 + 2 + "2");  //first two --> numbers, string
+
+console.log((2 + 2) + "2");  //use parenthesis while using the operations, so that precedence is given
+console.log("2" + (2 + 2));
+
+//Comparison 
+
+// comparing didn't give accurate results when used on two different types of datatypes
+
+// == compares two values
+// js automatically converts string to number
+console.log("2" == 2);
+
+// === match datatype also along with the value
+console.log("2" === 2);
+
+
+
